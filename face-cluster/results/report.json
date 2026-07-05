@@ -1,0 +1,96 @@
+{
+  "num_faces": 6,
+  "num_clusters": 3,
+  "clusters": {
+    "2": [
+      {
+        "face_uid": 0,
+        "source_file": "dataset\\person_01_0.jpg",
+        "face_index": 0,
+        "detection_confidence": 99.1,
+        "box": [
+          105.7,
+          43.7,
+          169.9,
+          133.6
+        ],
+        "cluster_id": 2,
+        "identity_confidence": 67.7
+      },
+      {
+        "face_uid": 1,
+        "source_file": "dataset\\person_01_1.jpg",
+        "face_index": 0,
+        "detection_confidence": 99.9,
+        "box": [
+          114.2,
+          33.9,
+          176.5,
+          118.2
+        ],
+        "cluster_id": 2,
+        "identity_confidence": 68.2
+      }
+    ],
+    "0": [
+      {
+        "face_uid": 2,
+        "source_file": "dataset\\person_02_0.jpg",
+        "face_index": 0,
+        "detection_confidence": 100.0,
+        "box": [
+          118.1,
+          86.1,
+          167.0,
+          147.9
+        ],
+        "cluster_id": 0,
+        "identity_confidence": 61.4
+      },
+      {
+        "face_uid": 3,
+        "source_file": "dataset\\person_02_1.jpg",
+        "face_index": 0,
+        "detection_confidence": 99.3,
+        "box": [
+          118.9,
+          73.5,
+          174.1,
+          150.5
+        ],
+        "cluster_id": 0,
+        "identity_confidence": 61.4
+      }
+    ],
+    "1": [
+      {
+        "face_uid": 4,
+        "source_file": "dataset\\person_03_0.jpg",
+        "face_index": 0,
+        "detection_confidence": 99.6,
+        "box": [
+          130.2,
+          7.2,
+          209.9,
+          111.7
+        ],
+        "cluster_id": 1,
+        "identity_confidence": 87.4
+      },
+      {
+        "face_uid": 5,
+        "source_file": "dataset\\person_03_1.jpg",
+        "face_index": 0,
+        "detection_confidence": 99.5,
+        "box": [
+          100.6,
+          8.8,
+          172.8,
+          103.7
+        ],
+        "cluster_id": 1,
+        "identity_confidence": 88.9
+      }
+    ]
+  }
+}
